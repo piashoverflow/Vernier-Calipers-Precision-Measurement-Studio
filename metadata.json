@@ -1,0 +1,6 @@
+{
+  "name": "Vernier Calipers & Precision Measurement Studio",
+  "description": "Interactive physics metrology simulation for Vernier Caliper anatomy, Vernier constant derivation, real-object measurement with magnifying zoom loupe, and zero error calibration practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
